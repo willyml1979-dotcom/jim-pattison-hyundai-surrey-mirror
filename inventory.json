@@ -1,6 +1,6 @@
 {
   "dealership": "Jim Pattison Hyundai Surrey",
-  "generated_at": "2026-12-09T17:54:47",
+  "generated_at": "2026-12-10T00:28:24",
   "vehicle_count": 117,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
@@ -13,18 +13,18 @@
       "make": "Hyundai",
       "model": "Elantra",
       "condition": "used",
-      "price": 9900.0,
+      "price": 8500.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2016 Hyundai Veloster ",
-      "vin": "KMHTC6AD1GU283595",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-surrey-mirror/used/103cf3ac575d.html",
-      "year": 2016,
-      "make": "Hyundai",
-      "model": "Veloster",
+      "name": "2017 Ford Focus Hatchback SE",
+      "vin": "1FADP3K24HL326218",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-surrey-mirror/used/47c2109663cd.html",
+      "year": 2017,
+      "make": "Ford",
+      "model": "Focus",
       "condition": "used",
-      "price": 8000.0,
+      "price": 9900.0,
       "price_currency": "CAD"
     },
     {
@@ -35,7 +35,7 @@
       "make": "Nissan",
       "model": "Sentra",
       "condition": "used",
-      "price": 10990.0,
+      "price": 9990.0,
       "price_currency": "CAD"
     },
     {
@@ -46,7 +46,7 @@
       "make": "Nissan",
       "model": "Micra",
       "condition": "used",
-      "price": 13550.0,
+      "price": 12800.0,
       "price_currency": "CAD"
     },
     {
@@ -57,18 +57,7 @@
       "make": "Subaru",
       "model": "Forester",
       "condition": "used",
-      "price": 22250.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2019 Hyundai Kona Ultimate",
-      "vin": "KM8K5CA51KU368894",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-surrey-mirror/used/bd2d61b2dfb3.html",
-      "year": 2019,
-      "make": "Hyundai",
-      "model": "Kona",
-      "condition": "used",
-      "price": 22500.0,
+      "price": 21990.0,
       "price_currency": "CAD"
     },
     {
@@ -79,7 +68,29 @@
       "make": "Dodge",
       "model": "Challenger",
       "condition": "used",
-      "price": 26900.0,
+      "price": 24900.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2022 Hyundai Elantra Preferred",
+      "vin": "KMHLM4AG0NU355587",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-surrey-mirror/used/55d9ba59af70.html",
+      "year": 2022,
+      "make": "Hyundai",
+      "model": "Elantra",
+      "condition": "used",
+      "price": 18500.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2022 Hyundai Tucson Preferred",
+      "vin": "KM8JBCAE0NU035806",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-surrey-mirror/used/954c21b0ae33.html",
+      "year": 2022,
+      "make": "Hyundai",
+      "model": "Tucson",
+      "condition": "used",
+      "price": 25500.0,
       "price_currency": "CAD"
     },
     {
@@ -90,7 +101,7 @@
       "make": "Hyundai",
       "model": "Venue",
       "condition": "used",
-      "price": 18990.0,
+      "price": 16900.0,
       "price_currency": "CAD"
     },
     {
@@ -105,14 +116,25 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Hyundai Tucson Hybrid Luxury",
-      "vin": "KM8JCCA14PU097013",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-surrey-mirror/used/0aa33379f8b0.html",
+      "name": "2023 Hyundai Elantra Preferred Tech",
+      "vin": "KMHLM4AG4PU536677",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-surrey-mirror/used/000428a2d715.html",
       "year": 2023,
       "make": "Hyundai",
-      "model": "Tucson Hybrid",
+      "model": "Elantra",
       "condition": "used",
-      "price": 30490.0,
+      "price": 21800.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023 Jeep Grand Cherokee Summit Reserve",
+      "vin": "1C4RJHEG4PC569696",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-surrey-mirror/used/4b0317b86cb8.html",
+      "year": 2023,
+      "make": "Jeep",
+      "model": "Grand Cherokee",
+      "condition": "used",
+      "price": 39900.0,
       "price_currency": "CAD"
     },
     {
@@ -123,18 +145,7 @@
       "make": "Volkswagen",
       "model": "Tiguan",
       "condition": "used",
-      "price": 25900.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Honda CR-V Sport",
-      "vin": "2HKRS4H55RH102922",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-surrey-mirror/used/868b8ea37eaf.html",
-      "year": 2024,
-      "make": "Honda",
-      "model": "CR-V",
-      "condition": "used",
-      "price": 39500.0,
+      "price": 24900.0,
       "price_currency": "CAD"
     },
     {
@@ -145,7 +156,7 @@
       "make": "Hyundai",
       "model": "Elantra",
       "condition": "used",
-      "price": 23900.0,
+      "price": 23390.0,
       "price_currency": "CAD"
     },
     {
@@ -156,40 +167,18 @@
       "make": "Mazda",
       "model": "CX-5",
       "condition": "used",
-      "price": 36390.0,
+      "price": 35788.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Hyundai Santa Fe Ultimate Calligraphy",
-      "vin": "5NMP5DGL9SH138565",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-surrey-mirror/used/93c0ff895bfd.html",
+      "name": "2025 Hyundai Tucson Preferred",
+      "vin": "5NMJBCDE5SH455919",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-surrey-mirror/used/38bcd76f142e.html",
       "year": 2025,
       "make": "Hyundai",
-      "model": "Santa Fe",
+      "model": "Tucson",
       "condition": "used",
-      "price": 48900.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Hyundai Santa Fe XRT",
-      "vin": "5NMP3DGL8SH103182",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-surrey-mirror/used/48b253655aa5.html",
-      "year": 2025,
-      "make": "Hyundai",
-      "model": "Santa Fe",
-      "condition": "used",
-      "price": 42495.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Hyundai Venue Preferred",
-      "vin": "KMHRC8A35SU384175",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-surrey-mirror/used/fa153770917f.html",
-      "year": 2025,
-      "make": "Hyundai",
-      "model": "Venue",
-      "condition": "used",
-      "price": 23650.0,
+      "price": 33000.0,
       "price_currency": "CAD"
     },
     {
@@ -259,6 +248,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2025 Volkswagen Taos Highline",
+      "vin": "3VV4C7B2XSM062975",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-surrey-mirror/used/52827b4890b6.html",
+      "year": 2025,
+      "make": "Volkswagen",
+      "model": "Taos",
+      "condition": "used",
+      "price": 32500.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2026 Hyundai Santa Fe Hybrid Ultimate Calligraphy",
       "vin": "KM8P5DG16TU187095",
       "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-surrey-mirror/used/43a386c99c1b.html",
@@ -266,7 +266,7 @@
       "make": "Hyundai",
       "model": "Santa Fe Hybrid",
       "condition": "used",
-      "price": 54900.0,
+      "price": 53900.0,
       "price_currency": "CAD"
     },
     {
