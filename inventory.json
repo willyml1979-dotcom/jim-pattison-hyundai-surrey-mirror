@@ -1,7 +1,7 @@
 {
   "dealership": "Jim Pattison Hyundai Surrey",
-  "generated_at": "2026-11-18T14:03:36",
-  "vehicle_count": 139,
+  "generated_at": "2026-12-09T17:54:47",
+  "vehicle_count": 117,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -226,6 +226,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2025 Hyundai Sonata 2.5L Preferred-Trend AWD",
+      "vin": "KMHL44JA6SA472311",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-surrey-mirror/new/ab206a519466.html",
+      "year": 2025,
+      "make": "Hyundai",
+      "model": "Sonata",
+      "condition": "new",
+      "price": 38442.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2025 Hyundai Tucson XRT AWD",
       "vin": "5NMJFCDE5SH515296",
       "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-surrey-mirror/new/247cf5bfc91c.html",
@@ -271,13 +282,13 @@
     },
     {
       "name": "2026 Hyundai Elantra Hybrid Luxury Sedan",
-      "vin": "KMHLN4DJXTU227746",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-surrey-mirror/new/1236de9a4c45.html",
+      "vin": "KMHLN4DJ2TU230494",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-surrey-mirror/new/ce8ca7aab662.html",
       "year": 2026,
       "make": "Hyundai",
       "model": "Elantra Hybrid",
       "condition": "new",
-      "price": 34267.0,
+      "price": 35017.0,
       "price_currency": "CAD"
     },
     {
@@ -310,51 +321,7 @@
       "make": "Hyundai",
       "model": "Elantra",
       "condition": "new",
-      "price": 28167.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Hyundai Elantra Preferred IVT w/Tech Pkg",
-      "vin": "KMHLM4DG0TU186437",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-surrey-mirror/new/1d19b5561dfb.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Elantra",
-      "condition": "new",
-      "price": 30367.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Hyundai Elantra Preferred IVT",
-      "vin": "KMHLM4DG3TU189557",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-surrey-mirror/new/8b3a492c5dec.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Elantra",
-      "condition": "new",
-      "price": 28167.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Hyundai Elantra Preferred IVT",
-      "vin": "KMHLM4DG8TU202643",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-surrey-mirror/new/787dff19b95a.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Elantra",
-      "condition": "new",
-      "price": 28167.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Hyundai Elantra Preferred IVT w/Tech Pkg",
-      "vin": "KMHLM4DG0TU202457",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-surrey-mirror/new/40d04b9987b2.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Elantra",
-      "condition": "new",
-      "price": 30017.0,
+      "price": 28667.0,
       "price_currency": "CAD"
     },
     {
@@ -376,29 +343,7 @@
       "make": "Hyundai",
       "model": "Elantra",
       "condition": "new",
-      "price": 26117.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Hyundai Elantra Preferred IVT w/Tech Pkg",
-      "vin": "KMHLM4DG6TU245359",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-surrey-mirror/new/1f8107f2aa83.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Elantra",
-      "condition": "new",
-      "price": 30117.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Hyundai Elantra Preferred IVT w/Tech Pkg",
-      "vin": "KMHLM4DG2TU238554",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-surrey-mirror/new/8f6459fd34b4.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Elantra",
-      "condition": "new",
-      "price": 30117.0,
+      "price": 26867.0,
       "price_currency": "CAD"
     },
     {
@@ -446,17 +391,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Hyundai Elantra Preferred IVT w/Tech Pkg",
-      "vin": "KMHLM4DG8TU244357",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-surrey-mirror/new/e6c3524f1f4b.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Elantra",
-      "condition": "new",
-      "price": 29767.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Hyundai Elantra Essential IVT",
       "vin": "KMHLM4DG0TU275344",
       "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-surrey-mirror/new/f7b4ae124a84.html",
@@ -464,7 +398,7 @@
       "make": "Hyundai",
       "model": "Elantra",
       "condition": "new",
-      "price": 26117.0,
+      "price": 26867.0,
       "price_currency": "CAD"
     },
     {
@@ -475,7 +409,7 @@
       "make": "Hyundai",
       "model": "Elantra",
       "condition": "new",
-      "price": 26117.0,
+      "price": 26867.0,
       "price_currency": "CAD"
     },
     {
@@ -497,29 +431,7 @@
       "make": "Hyundai",
       "model": "Elantra",
       "condition": "new",
-      "price": 26117.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Hyundai Elantra Preferred IVT w/Tech Pkg",
-      "vin": "KMHLM4DG1TU296543",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-surrey-mirror/new/914b04057cb3.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Elantra",
-      "condition": "new",
-      "price": 30266.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Hyundai Elantra Preferred IVT w/Tech Pkg",
-      "vin": "KMHLM4DG6TU296537",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-surrey-mirror/new/1abf15e8b098.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Elantra",
-      "condition": "new",
-      "price": 30266.0,
+      "price": 26867.0,
       "price_currency": "CAD"
     },
     {
@@ -530,7 +442,7 @@
       "make": "Hyundai",
       "model": "Elantra",
       "condition": "new",
-      "price": 30117.0,
+      "price": 30867.0,
       "price_currency": "CAD"
     },
     {
@@ -541,51 +453,18 @@
       "make": "Hyundai",
       "model": "Elantra",
       "condition": "new",
-      "price": 30117.0,
+      "price": 30867.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Hyundai IONIQ 5 Preferred AWD Long Range",
-      "vin": "KM8KNDDC3TU404277",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-surrey-mirror/new/010b22402996.html",
+      "name": "2026 Hyundai Elantra Preferred IVT w/Tech Pkg",
+      "vin": "KMHLM4DGXTU307328",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-surrey-mirror/new/d609b7bef669.html",
       "year": 2026,
       "make": "Hyundai",
-      "model": "IONIQ 5",
+      "model": "Elantra",
       "condition": "new",
-      "price": 55517.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Hyundai IONIQ 9 Preferred + AWD w/Ultimate Calligraphy Pkg",
-      "vin": "KM8MYFS5XTA013595",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-surrey-mirror/new/dcfabfd0b133.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "IONIQ 9",
-      "condition": "new",
-      "price": 84267.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Hyundai Kona Electric Preferred FWD w/Ultimate Package",
-      "vin": "KM8HE3A63TU040946",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-surrey-mirror/new/96545951cbc3.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Kona Electric",
-      "condition": "new",
-      "price": 49217.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Hyundai Kona Electric Preferred FWD",
-      "vin": "KM8HC3A61TU046234",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-surrey-mirror/new/cf58d2e2961b.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Kona Electric",
-      "condition": "new",
-      "price": 44917.0,
+      "price": 30867.0,
       "price_currency": "CAD"
     },
     {
@@ -603,39 +482,6 @@
       "name": "2026 Hyundai Kona 2.0L Preferred AWD w/Trend Package",
       "vin": "KM8HCCAB4TU440985",
       "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-surrey-mirror/new/30fd3e7bd3f2.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Kona",
-      "condition": "new",
-      "price": 35617.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Hyundai Kona 2.0L Preferred AWD w/Trend Package",
-      "vin": "KM8HCCAB2TU482023",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-surrey-mirror/new/ed983f1eb56f.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Kona",
-      "condition": "new",
-      "price": 35617.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Hyundai Kona 2.0L Preferred AWD w/Trend Package",
-      "vin": "KM8HCCAB6TU491226",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-surrey-mirror/new/a4273b914299.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Kona",
-      "condition": "new",
-      "price": 35617.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Hyundai Kona 2.0L Preferred AWD w/Trend Package",
-      "vin": "KM8HCCAB7TU490358",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-surrey-mirror/new/a6d162ecf570.html",
       "year": 2026,
       "make": "Hyundai",
       "model": "Kona",
@@ -755,28 +601,6 @@
     },
     {
       "name": "2026 Hyundai Santa Fe Hybrid Ultimate Calligraphy AWD",
-      "vin": "KM8P5DG14TU192070",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-surrey-mirror/new/7c67ea15684c.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Santa Fe Hybrid",
-      "condition": "new",
-      "price": 59817.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Hyundai Santa Fe Hybrid Luxury AWD",
-      "vin": "KM8P3DG15TU191807",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-surrey-mirror/new/548ab627e282.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Santa Fe Hybrid",
-      "condition": "new",
-      "price": 56817.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Hyundai Santa Fe Hybrid Ultimate Calligraphy AWD",
       "vin": "KM8P5DG19TU194672",
       "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-surrey-mirror/new/7ec7a78f6b7a.html",
       "year": 2026,
@@ -784,17 +608,6 @@
       "model": "Santa Fe Hybrid",
       "condition": "new",
       "price": 60167.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Hyundai Santa Fe Hybrid Preferred AWD w/Trend Pkg",
-      "vin": "KM8P3DG1XTU207743",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-surrey-mirror/new/3eef3c617746.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Santa Fe Hybrid",
-      "condition": "new",
-      "price": 51067.0,
       "price_currency": "CAD"
     },
     {
@@ -843,30 +656,8 @@
     },
     {
       "name": "2026 Hyundai Tucson Hybrid Ultimate AWD",
-      "vin": "KM8JCDD11TU499857",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-surrey-mirror/new/7716108e54ed.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Tucson Hybrid",
-      "condition": "new",
-      "price": 50967.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Hyundai Tucson Hybrid Ultimate AWD",
       "vin": "KM8JCDD10TU495458",
       "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-surrey-mirror/new/6065022fcc1a.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Tucson Hybrid",
-      "condition": "new",
-      "price": 50967.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Hyundai Tucson Hybrid Ultimate AWD",
-      "vin": "KM8JCDD13TU496913",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-surrey-mirror/new/fafdbd5f931a.html",
       "year": 2026,
       "make": "Hyundai",
       "model": "Tucson Hybrid",
@@ -889,17 +680,6 @@
       "name": "2026 Hyundai Tucson Hybrid Ultimate AWD",
       "vin": "KM8JCDD17TU495442",
       "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-surrey-mirror/new/6bfdb4561de9.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Tucson Hybrid",
-      "condition": "new",
-      "price": 50967.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Hyundai Tucson Hybrid Ultimate AWD",
-      "vin": "KM8JCDD15TU496511",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-surrey-mirror/new/a50ac325c96e.html",
       "year": 2026,
       "make": "Hyundai",
       "model": "Tucson Hybrid",
@@ -1007,17 +787,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Hyundai Tucson Hybrid Ultimate AWD",
-      "vin": "KM8JCDD15TU535307",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-surrey-mirror/new/e2b25e739188.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Tucson Hybrid",
-      "condition": "new",
-      "price": 50967.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Hyundai Tucson Preferred AWD",
       "vin": "3KMJBCDE6TE032028",
       "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-surrey-mirror/new/336cc0d4537a.html",
@@ -1026,28 +795,6 @@
       "model": "Tucson",
       "condition": "new",
       "price": 38667.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Hyundai Tucson Preferred AWD w/Trend Pkg",
-      "vin": "3KMJCCDE5TE035774",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-surrey-mirror/new/4392c454f250.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Tucson",
-      "condition": "new",
-      "price": 42367.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Hyundai Tucson Preferred AWD w/Trend Pkg",
-      "vin": "3KMJCCDEXTE036967",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-surrey-mirror/new/e6e6e7259db9.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Tucson",
-      "condition": "new",
-      "price": 42367.0,
       "price_currency": "CAD"
     },
     {
@@ -1092,17 +839,6 @@
       "model": "Tucson",
       "condition": "new",
       "price": 42017.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Hyundai Tucson Preferred AWD w/Trend Pkg",
-      "vin": "KM8JCCDE4TU491684",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-surrey-mirror/new/3c13787cc954.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Tucson",
-      "condition": "new",
-      "price": 42367.0,
       "price_currency": "CAD"
     },
     {
@@ -1157,7 +893,7 @@
       "make": "Hyundai",
       "model": "Venue",
       "condition": "new",
-      "price": 27467.0,
+      "price": 28217.0,
       "price_currency": "CAD"
     },
     {
@@ -1168,7 +904,7 @@
       "make": "Hyundai",
       "model": "Venue",
       "condition": "new",
-      "price": 29517.0,
+      "price": 28767.0,
       "price_currency": "CAD"
     },
     {
@@ -1179,7 +915,7 @@
       "make": "Hyundai",
       "model": "Venue",
       "condition": "new",
-      "price": 29517.0,
+      "price": 28767.0,
       "price_currency": "CAD"
     },
     {
@@ -1190,7 +926,7 @@
       "make": "Hyundai",
       "model": "Venue",
       "condition": "new",
-      "price": 27467.0,
+      "price": 26717.0,
       "price_currency": "CAD"
     },
     {
@@ -1205,14 +941,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Hyundai Venue Venue",
+      "name": "2026 Hyundai Venue Preferred IVT",
       "vin": "KMHRC8A37TU503829",
       "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-surrey-mirror/new/d248798aa065.html",
       "year": 2026,
       "make": "Hyundai",
       "model": "Venue",
       "condition": "new",
-      "price": 27017.0,
+      "price": 26267.0,
       "price_currency": "CAD"
     },
     {
@@ -1249,17 +985,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Hyundai IONIQ 5 Ultimate AWD",
-      "vin": "KM8KRDDC3VU427937",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-surrey-mirror/new/af25d78e3291.html",
-      "year": 2027,
-      "make": "Hyundai",
-      "model": "IONIQ 5",
-      "condition": "new",
-      "price": 66517.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2027 Hyundai IONIQ 9 Ultimate Calligraphy + AWD",
       "vin": "KM8MYFS50VA030828",
       "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-surrey-mirror/new/44ea3b280cfa.html",
@@ -1267,18 +992,7 @@
       "make": "Hyundai",
       "model": "IONIQ 9",
       "condition": "new",
-      "price": 84617.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Hyundai IONIQ 9 IONIQ 9",
-      "vin": "KM8MYFS51VA030935",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-surrey-mirror/new/26561410763c.html",
-      "year": 2027,
-      "make": "Hyundai",
-      "model": "IONIQ 9",
-      "condition": "new",
-      "price": 87317.0,
+      "price": 85367.0,
       "price_currency": "CAD"
     },
     {
@@ -1289,7 +1003,7 @@
       "make": "Hyundai",
       "model": "Kona Electric",
       "condition": "new",
-      "price": 49167.0,
+      "price": 48417.0,
       "price_currency": "CAD"
     },
     {
@@ -1326,14 +1040,25 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Hyundai Kona 2.0L Essential FWD",
-      "vin": "KM8HA3AB5VU513595",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-surrey-mirror/new/d72ef2d8a43d.html",
+      "name": "2027 Hyundai Kona Electric Preferred FWD w/Ultimate Package",
+      "vin": "KM8HE3A67VU049622",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-surrey-mirror/new/a40bdb822f20.html",
       "year": 2027,
       "make": "Hyundai",
-      "model": "Kona",
+      "model": "Kona Electric",
       "condition": "new",
-      "price": 30367.0,
+      "price": 51717.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Hyundai Kona Electric Preferred FWD w/Ultimate Package Two-Tone",
+      "vin": "KM8HE3A62VU051813",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-surrey-mirror/new/64660f1ce2a7.html",
+      "year": 2027,
+      "make": "Hyundai",
+      "model": "Kona Electric",
+      "condition": "new",
+      "price": 51017.0,
       "price_currency": "CAD"
     },
     {
@@ -1458,17 +1183,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Hyundai Palisade Hybrid Luxury 8-Passenger AWD",
-      "vin": "KM8RKESAXVU143411",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-surrey-mirror/new/ddd7f5db6897.html",
-      "year": 2027,
-      "make": "Hyundai",
-      "model": "Palisade Hybrid",
-      "condition": "new",
-      "price": 64967.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2027 Hyundai Palisade Hybrid Ultimate Calligraphy AWD",
       "vin": "KM8RMESA5VU145562",
       "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-surrey-mirror/new/5914af35095e.html",
@@ -1477,6 +1191,50 @@
       "model": "Palisade Hybrid",
       "condition": "new",
       "price": 69967.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Hyundai Palisade Hybrid Ultimate Calligraphy AWD",
+      "vin": "KM8RMESA8VU148102",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-surrey-mirror/new/9d2af0d11753.html",
+      "year": 2027,
+      "make": "Hyundai",
+      "model": "Palisade Hybrid",
+      "condition": "new",
+      "price": 70117.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Hyundai Palisade Hybrid Ultimate Calligraphy AWD",
+      "vin": "KM8RMESA4VU163440",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-surrey-mirror/new/147c2161331f.html",
+      "year": 2027,
+      "make": "Hyundai",
+      "model": "Palisade Hybrid",
+      "condition": "new",
+      "price": 70467.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Hyundai Palisade Hybrid Ultimate Calligraphy AWD",
+      "vin": "KM8RMESA2VU161749",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-surrey-mirror/new/a0347ec9a1ae.html",
+      "year": 2027,
+      "make": "Hyundai",
+      "model": "Palisade Hybrid",
+      "condition": "new",
+      "price": 70467.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Hyundai Palisade Hybrid Ultimate Calligraphy AWD",
+      "vin": "KM8RMESA6VU169997",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-surrey-mirror/new/73aa938ef73e.html",
+      "year": 2027,
+      "make": "Hyundai",
+      "model": "Palisade Hybrid",
+      "condition": "new",
+      "price": 70467.0,
       "price_currency": "CAD"
     },
     {
@@ -1491,6 +1249,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2027 Hyundai Palisade Ultimate Calligraphy Night AWD",
+      "vin": "KM8RMES26VU146745",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-surrey-mirror/new/72c9c9fa4a85.html",
+      "year": 2027,
+      "make": "Hyundai",
+      "model": "Palisade",
+      "condition": "new",
+      "price": 65456.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2027 Hyundai Santa Fe Hybrid Ultimate Calligraphy AWD",
       "vin": "KM8P5DG14VU219657",
       "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-surrey-mirror/new/e5030ae80c1a.html",
@@ -1502,28 +1271,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Hyundai Santa Fe Hybrid Preferred AWD w/Trend Pkg",
-      "vin": "KM8P3DG14VU219745",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-surrey-mirror/new/0c999862c5a6.html",
-      "year": 2027,
-      "make": "Hyundai",
-      "model": "Santa Fe Hybrid",
-      "condition": "new",
-      "price": 52617.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Hyundai Santa Fe Hybrid Preferred AWD w/Trend Pkg",
-      "vin": "KM8P3DG17VU220470",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-surrey-mirror/new/a1f299fbd019.html",
-      "year": 2027,
-      "make": "Hyundai",
-      "model": "Santa Fe Hybrid",
-      "condition": "new",
-      "price": 52267.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2027 Hyundai Santa Fe Hybrid Ultimate Calligraphy AWD",
       "vin": "KM8P5DG15VU221031",
       "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-surrey-mirror/new/fb8208535d5a.html",
@@ -1532,6 +1279,17 @@
       "model": "Santa Fe Hybrid",
       "condition": "new",
       "price": 60367.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Hyundai Venue Essential FWD w/Two-Tone",
+      "vin": "KMHRB8A34VU507875",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-surrey-mirror/new/5aa05718b227.html",
+      "year": 2027,
+      "make": "Hyundai",
+      "model": "Venue",
+      "condition": "new",
+      "price": 27117.0,
       "price_currency": "CAD"
     }
   ]
