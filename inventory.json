@@ -1,7 +1,7 @@
 {
   "dealership": "Jim Pattison Hyundai Surrey",
-  "generated_at": "2026-12-10T00:28:24",
-  "vehicle_count": 117,
+  "generated_at": "2026-12-10T21:15:38",
+  "vehicle_count": 115,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -200,7 +200,7 @@
       "make": "Hyundai",
       "model": "Kona",
       "condition": "new",
-      "price": 37467.0,
+      "price": 38217.0,
       "price_currency": "CAD"
     },
     {
@@ -211,7 +211,7 @@
       "make": "Hyundai",
       "model": "Kona",
       "condition": "new",
-      "price": 37417.0,
+      "price": 38167.0,
       "price_currency": "CAD"
     },
     {
@@ -733,17 +733,6 @@
     },
     {
       "name": "2026 Hyundai Tucson Hybrid Ultimate AWD",
-      "vin": "KM8JCDD14TU513394",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-surrey-mirror/new/79c780659314.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Tucson Hybrid",
-      "condition": "new",
-      "price": 50617.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Hyundai Tucson Hybrid Ultimate AWD",
       "vin": "KM8JCDD17TU513339",
       "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-surrey-mirror/new/fe5b19b16c27.html",
       "year": 2026,
@@ -823,17 +812,6 @@
       "name": "2026 Hyundai Tucson Preferred AWD w/Trend Pkg",
       "vin": "KM8JCCDE3TU487173",
       "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-surrey-mirror/new/5fc18f367b0b.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Tucson",
-      "condition": "new",
-      "price": 42017.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Hyundai Tucson Preferred AWD w/Trend Pkg",
-      "vin": "KM8JCCDE8TU491641",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-surrey-mirror/new/76564c7f9115.html",
       "year": 2026,
       "make": "Hyundai",
       "model": "Tucson",
@@ -937,7 +915,7 @@
       "make": "Hyundai",
       "model": "Venue",
       "condition": "new",
-      "price": 27017.0,
+      "price": 26267.0,
       "price_currency": "CAD"
     },
     {
@@ -970,7 +948,7 @@
       "make": "Hyundai",
       "model": "IONIQ 5",
       "condition": "new",
-      "price": 66517.0,
+      "price": 65017.0,
       "price_currency": "CAD"
     },
     {
@@ -981,7 +959,7 @@
       "make": "Hyundai",
       "model": "IONIQ 5",
       "condition": "new",
-      "price": 66517.0,
+      "price": 65017.0,
       "price_currency": "CAD"
     },
     {
@@ -1014,7 +992,7 @@
       "make": "Hyundai",
       "model": "Kona Electric",
       "condition": "new",
-      "price": 49167.0,
+      "price": 48417.0,
       "price_currency": "CAD"
     },
     {
@@ -1025,7 +1003,7 @@
       "make": "Hyundai",
       "model": "Kona Electric",
       "condition": "new",
-      "price": 49167.0,
+      "price": 48417.0,
       "price_currency": "CAD"
     },
     {
@@ -1113,7 +1091,7 @@
       "make": "Hyundai",
       "model": "Kona",
       "condition": "new",
-      "price": 34867.0,
+      "price": 35617.0,
       "price_currency": "CAD"
     },
     {
@@ -1124,7 +1102,7 @@
       "make": "Hyundai",
       "model": "Kona",
       "condition": "new",
-      "price": 34867.0,
+      "price": 35617.0,
       "price_currency": "CAD"
     },
     {
@@ -1135,7 +1113,7 @@
       "make": "Hyundai",
       "model": "Kona",
       "condition": "new",
-      "price": 30367.0,
+      "price": 31117.0,
       "price_currency": "CAD"
     },
     {
@@ -1146,7 +1124,7 @@
       "make": "Hyundai",
       "model": "Kona",
       "condition": "new",
-      "price": 34867.0,
+      "price": 35617.0,
       "price_currency": "CAD"
     },
     {
@@ -1168,7 +1146,7 @@
       "make": "Hyundai",
       "model": "Kona",
       "condition": "new",
-      "price": 36967.0,
+      "price": 37717.0,
       "price_currency": "CAD"
     },
     {
@@ -1267,7 +1245,7 @@
       "make": "Hyundai",
       "model": "Santa Fe Hybrid",
       "condition": "new",
-      "price": 60017.0,
+      "price": 60767.0,
       "price_currency": "CAD"
     },
     {
@@ -1278,7 +1256,7 @@
       "make": "Hyundai",
       "model": "Santa Fe Hybrid",
       "condition": "new",
-      "price": 60367.0,
+      "price": 61117.0,
       "price_currency": "CAD"
     },
     {
