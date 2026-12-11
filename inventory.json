@@ -1,7 +1,7 @@
 {
   "dealership": "Jim Pattison Hyundai Surrey",
-  "generated_at": "2026-12-10T21:15:38",
-  "vehicle_count": 115,
+  "generated_at": "2026-12-10T23:31:22",
+  "vehicle_count": 114,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -58,17 +58,6 @@
       "model": "Forester",
       "condition": "used",
       "price": 21990.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2022 Dodge Challenger SXT",
-      "vin": "2C3CDZAG9NH117553",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-hyundai-surrey-mirror/used/8a1b21b7d212.html",
-      "year": 2022,
-      "make": "Dodge",
-      "model": "Challenger",
-      "condition": "used",
-      "price": 24900.0,
       "price_currency": "CAD"
     },
     {
